@@ -1,0 +1,6 @@
+{
+  "name": "ReachPoint",
+  "description": "Mobile-first GPS destination arrival alert app that tracks your live location against a target geofence and triggers local notifications, alarm audio, and vibration when you arrive.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
